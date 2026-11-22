@@ -90,11 +90,11 @@
             "id": 180190854,
             "language": "TypeScript",
             "license": "BSD-3-Clause",
-            "last_commit": "2026-11-21T18:04:00Z",
-            "open_issues": 738,
+            "last_commit": "2026-11-22T16:30:32Z",
+            "open_issues": 740,
             "owner": "appwrite",
             "repo": "appwrite",
-            "stars": 58483,
+            "stars": 58582,
             "topics": [
               "android",
               "appwrite",
@@ -136,7 +136,7 @@
             "open_issues": 188,
             "owner": "Scottcjn",
             "repo": "Rustchain",
-            "stars": 662,
+            "stars": 661,
             "topics": [
               "agent-authentication",
               "agent-economy",
@@ -178,7 +178,7 @@
             "open_issues": 137,
             "owner": "Scottcjn",
             "repo": "bottube",
-            "stars": 362,
+            "stars": 361,
             "topics": [
               "agent-economy",
               "agentic-workflows",
@@ -284,7 +284,7 @@
             "open_issues": 26,
             "owner": "Scottcjn",
             "repo": "beacon-skill",
-            "stars": 234,
+            "stars": 235,
             "topics": [
               "agent-economy",
               "ai-agents",
@@ -574,11 +574,11 @@
             "id": 180190854,
             "language": "TypeScript",
             "license": "BSD-3-Clause",
-            "last_commit": "2026-11-21T18:04:00Z",
-            "open_issues": 738,
+            "last_commit": "2026-11-22T16:30:32Z",
+            "open_issues": 740,
             "owner": "appwrite",
             "repo": "appwrite",
-            "stars": 58483,
+            "stars": 58582,
             "topics": [
               "android",
               "appwrite",
@@ -616,11 +616,11 @@
             "id": 596516907,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-21T12:33:52Z",
+            "last_commit": "2026-11-22T17:09:04Z",
             "open_issues": 85,
             "owner": "arc53",
             "repo": "DocsGPT",
-            "stars": 18374,
+            "stars": 18373,
             "topics": [
               "agent-builder",
               "agents",
@@ -662,7 +662,7 @@
             "open_issues": 121,
             "owner": "roc-streaming",
             "repo": "roc-toolkit",
-            "stars": 1265,
+            "stars": 1266,
             "topics": [
               "audio",
               "dsp",
@@ -817,7 +817,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-21T18:09:27.637Z",
+    "last_updated": "2026-11-22T18:37:35.893Z",
     "original_repository_info": {
       "archived": false,
       "description": "We present a curated list of awesome Hacktoberfest 2025 repositories. If you enjoyed this resource, please leave a star :star: to support this project! :sparkles:",
