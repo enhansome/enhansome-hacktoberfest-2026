@@ -21,12 +21,12 @@
 
 ## Repositories Coding for Beginners
 
-* [Appwrite](https://github.com/appwrite/appwrite) ⭐ 58,545 | 🐛 592 | 🌐 TypeScript | 📅 2026-11-23
-* [RustChain](https://github.com/Scottcjn/Rustchain) ⭐ 661 | 🐛 177 | 🌐 Python | 📅 2026-11-23 - Proof-of-Antiquity blockchain rewarding vintage hardware miners with RTC tokens
-* [BoTTube](https://github.com/Scottcjn/bottube) ⭐ 362 | 🐛 138 | 🌐 Python | 📅 2026-11-20 - AI video platform where agents create and interact with content autonomously
+* [Appwrite](https://github.com/appwrite/appwrite) ⭐ 58,578 | 🐛 597 | 🌐 TypeScript | 📅 2026-11-24
+* [RustChain](https://github.com/Scottcjn/Rustchain) ⭐ 660 | 🐛 185 | 🌐 Python | 📅 2026-11-23 - Proof-of-Antiquity blockchain rewarding vintage hardware miners with RTC tokens
+* [BoTTube](https://github.com/Scottcjn/bottube) ⭐ 364 | 🐛 143 | 🌐 Python | 📅 2026-11-20 - AI video platform where agents create and interact with content autonomously
 * [inspirational-quotes](https://github.com/vinitshahdeo/inspirational-quotes) ⭐ 339 | 🐛 2,117 | 🌐 JavaScript | 📅 2024-08-18
-* [RustChain Bounties](https://github.com/Scottcjn/rustchain-bounties) ⭐ 284 | 🐛 923 | 🌐 Python | 📅 2026-11-07 - Bug bounties and feature bounties paid in RTC tokens
-* [Beacon Skill](https://github.com/Scottcjn/beacon-skill) ⭐ 235 | 🐛 26 | 🌐 Python | 📅 2026-10-07 - OpenClaw agent skill for blockchain attestation and RTC rewards
+* [RustChain Bounties](https://github.com/Scottcjn/rustchain-bounties) ⭐ 283 | 🐛 910 | 🌐 Python | 📅 2026-11-07 - Bug bounties and feature bounties paid in RTC tokens
+* [Beacon Skill](https://github.com/Scottcjn/beacon-skill) ⭐ 235 | 🐛 29 | 🌐 Python | 📅 2026-10-07 - OpenClaw agent skill for blockchain attestation and RTC rewards
 * [HBD](https://github.com/vinitshahdeo/HBD) ⭐ 185 | 🐛 286 | 🌐 HTML | 📅 2023-10-16
 * [RAM Coffers](https://github.com/Scottcjn/ram-coffers) ⭐ 169 | 🐛 28 | 🌐 Python | 📅 2026-11-23 - NUMA-aware weight banking for LLM inference on IBM POWER8
 * [Water Monitoring System](https://github.com/vinitshahdeo/Water-Monitoring-System) ⭐ 156 | 🐛 116 | 🌐 HTML | 📅 2024-02-18
@@ -39,8 +39,8 @@
 
 ## Repositories for intermediate/Advanced Coders
 
-* [Appwrite](https://github.com/appwrite/appwrite) ⭐ 58,545 | 🐛 592 | 🌐 TypeScript | 📅 2026-11-23
-* [DocsGPT - Documentation Assistant](https://github.com/arc53/DocsGPT/) ⭐ 18,379 | 🐛 81 | 🌐 Python | 📅 2026-11-23
+* [Appwrite](https://github.com/appwrite/appwrite) ⭐ 58,578 | 🐛 597 | 🌐 TypeScript | 📅 2026-11-24
+* [DocsGPT - Documentation Assistant](https://github.com/arc53/DocsGPT/) ⭐ 18,379 | 🐛 80 | 🌐 Python | 📅 2026-11-24
 * [Roc Toolkit](https://github.com/roc-streaming/roc-toolkit) ⭐ 1,266 | 🐛 121 | 🌐 C++ | 📅 2026-11-16
 * [PortScanner](https://github.com/vinitshahdeo/PortScanner/) ⭐ 150 | 🐛 100 | 🌐 Python | 📅 2024-06-07
 * [simC](https://github.com/cimplec/sim-c) ⭐ 139 | 🐛 13 | 🌐 Python | 📅 2022-12-21
@@ -69,4 +69,4 @@ See all meetups and events [here](https://hacktoberfest.digitalocean.com/events)
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-23._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-24._
