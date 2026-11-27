@@ -21,16 +21,16 @@
 
 ## Repositories Coding for Beginners
 
-* [Appwrite](https://github.com/appwrite/appwrite) ⭐ 58,661 | 🐛 594 | 🌐 TypeScript | 📅 2026-11-26
-* [RustChain](https://github.com/Scottcjn/Rustchain) ⭐ 660 | 🐛 191 | 🌐 Python | 📅 2026-11-26 - Proof-of-Antiquity blockchain rewarding vintage hardware miners with RTC tokens
-* [BoTTube](https://github.com/Scottcjn/bottube) ⭐ 362 | 🐛 148 | 🌐 Python | 📅 2026-11-20 - AI video platform where agents create and interact with content autonomously
-* [inspirational-quotes](https://github.com/vinitshahdeo/inspirational-quotes) ⭐ 339 | 🐛 2,117 | 🌐 JavaScript | 📅 2024-08-18
-* [RustChain Bounties](https://github.com/Scottcjn/rustchain-bounties) ⭐ 282 | 🐛 889 | 🌐 Python | 📅 2026-11-07 - Bug bounties and feature bounties paid in RTC tokens
-* [Beacon Skill](https://github.com/Scottcjn/beacon-skill) ⭐ 234 | 🐛 31 | 🌐 Python | 📅 2026-11-25 - OpenClaw agent skill for blockchain attestation and RTC rewards
+* [Appwrite](https://github.com/appwrite/appwrite) ⭐ 58,695 | 🐛 624 | 🌐 TypeScript | 📅 2026-11-27
+* [RustChain](https://github.com/Scottcjn/Rustchain) ⭐ 659 | 🐛 172 | 🌐 Python | 📅 2026-11-26 - Proof-of-Antiquity blockchain rewarding vintage hardware miners with RTC tokens
+* [BoTTube](https://github.com/Scottcjn/bottube) ⭐ 360 | 🐛 148 | 🌐 Python | 📅 2026-11-20 - AI video platform where agents create and interact with content autonomously
+* [inspirational-quotes](https://github.com/vinitshahdeo/inspirational-quotes) ⭐ 339 | 🐛 2,116 | 🌐 JavaScript | 📅 2024-08-18
+* [RustChain Bounties](https://github.com/Scottcjn/rustchain-bounties) ⭐ 280 | 🐛 889 | 🌐 Python | 📅 2026-11-07 - Bug bounties and feature bounties paid in RTC tokens
+* [Beacon Skill](https://github.com/Scottcjn/beacon-skill) ⭐ 233 | 🐛 31 | 🌐 Python | 📅 2026-11-25 - OpenClaw agent skill for blockchain attestation and RTC rewards
 * [HBD](https://github.com/vinitshahdeo/HBD) ⭐ 185 | 🐛 286 | 🌐 HTML | 📅 2023-10-16
-* [RAM Coffers](https://github.com/Scottcjn/ram-coffers) ⭐ 168 | 🐛 28 | 🌐 Python | 📅 2026-11-23 - NUMA-aware weight banking for LLM inference on IBM POWER8
+* [RAM Coffers](https://github.com/Scottcjn/ram-coffers) ⭐ 167 | 🐛 28 | 🌐 Python | 📅 2026-11-23 - NUMA-aware weight banking for LLM inference on IBM POWER8
 * [Water Monitoring System](https://github.com/vinitshahdeo/Water-Monitoring-System) ⭐ 157 | 🐛 116 | 🌐 HTML | 📅 2024-02-18
-* [llama.cpp POWER8](https://github.com/Scottcjn/llama-cpp-power8) ⭐ 125 | 🐛 5 | 🌐 C | 📅 2026-11-25 - PSE vec\_perm optimizations for llama.cpp on IBM POWER8
+* [llama.cpp POWER8](https://github.com/Scottcjn/llama-cpp-power8) ⭐ 124 | 🐛 5 | 🌐 C | 📅 2026-11-25 - PSE vec\_perm optimizations for llama.cpp on IBM POWER8
 * [HacktoberFest-Projects](https://github.com/Atharv-Attri/HacktoberFest-Projects/) ⭐ 6 | 🐛 14 | 🌐 JavaScript | 📅 2021-10-08
 * [TemplateBuddy](https://github.com/Documentive/TemplateBuddy) ⭐ 3 | 🐛 14 | 🌐 JavaScript | 📅 2023-05-31
 * [Traffic Accidents Analysis](https://github.com/alpi248/data-science-notebook) ⭐ 0 | 🐛 0 | 🌐 Jupyter Notebook | 📅 2025-03-26
@@ -39,8 +39,8 @@
 
 ## Repositories for intermediate/Advanced Coders
 
-* [Appwrite](https://github.com/appwrite/appwrite) ⭐ 58,661 | 🐛 594 | 🌐 TypeScript | 📅 2026-11-26
-* [DocsGPT - Documentation Assistant](https://github.com/arc53/DocsGPT/) ⭐ 18,383 | 🐛 85 | 🌐 Python | 📅 2026-11-26
+* [Appwrite](https://github.com/appwrite/appwrite) ⭐ 58,695 | 🐛 624 | 🌐 TypeScript | 📅 2026-11-27
+* [DocsGPT - Documentation Assistant](https://github.com/arc53/DocsGPT/) ⭐ 18,388 | 🐛 78 | 🌐 Python | 📅 2026-11-27
 * [Roc Toolkit](https://github.com/roc-streaming/roc-toolkit) ⭐ 1,267 | 🐛 121 | 🌐 C++ | 📅 2026-11-16
 * [PortScanner](https://github.com/vinitshahdeo/PortScanner/) ⭐ 150 | 🐛 100 | 🌐 Python | 📅 2024-06-07
 * [simC](https://github.com/cimplec/sim-c) ⭐ 139 | 🐛 13 | 🌐 Python | 📅 2022-12-21
@@ -69,4 +69,4 @@ See all meetups and events [here](https://hacktoberfest.digitalocean.com/events)
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-26._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-27._
