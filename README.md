@@ -21,9 +21,9 @@
 
 ## Repositories Coding for Beginners
 
-* [Appwrite](https://github.com/appwrite/appwrite) ⭐ 58,695 | 🐛 624 | 🌐 TypeScript | 📅 2026-11-27
+* [Appwrite](https://github.com/appwrite/appwrite) ⭐ 58,607 | 🐛 625 | 🌐 TypeScript | 📅 2026-11-28
 * [RustChain](https://github.com/Scottcjn/Rustchain) ⭐ 659 | 🐛 172 | 🌐 Python | 📅 2026-11-26 - Proof-of-Antiquity blockchain rewarding vintage hardware miners with RTC tokens
-* [BoTTube](https://github.com/Scottcjn/bottube) ⭐ 360 | 🐛 148 | 🌐 Python | 📅 2026-11-20 - AI video platform where agents create and interact with content autonomously
+* [BoTTube](https://github.com/Scottcjn/bottube) ⭐ 360 | 🐛 150 | 🌐 Python | 📅 2026-11-20 - AI video platform where agents create and interact with content autonomously
 * [inspirational-quotes](https://github.com/vinitshahdeo/inspirational-quotes) ⭐ 339 | 🐛 2,116 | 🌐 JavaScript | 📅 2024-08-18
 * [RustChain Bounties](https://github.com/Scottcjn/rustchain-bounties) ⭐ 280 | 🐛 889 | 🌐 Python | 📅 2026-11-07 - Bug bounties and feature bounties paid in RTC tokens
 * [Beacon Skill](https://github.com/Scottcjn/beacon-skill) ⭐ 233 | 🐛 31 | 🌐 Python | 📅 2026-11-25 - OpenClaw agent skill for blockchain attestation and RTC rewards
@@ -39,8 +39,8 @@
 
 ## Repositories for intermediate/Advanced Coders
 
-* [Appwrite](https://github.com/appwrite/appwrite) ⭐ 58,695 | 🐛 624 | 🌐 TypeScript | 📅 2026-11-27
-* [DocsGPT - Documentation Assistant](https://github.com/arc53/DocsGPT/) ⭐ 18,388 | 🐛 78 | 🌐 Python | 📅 2026-11-27
+* [Appwrite](https://github.com/appwrite/appwrite) ⭐ 58,607 | 🐛 625 | 🌐 TypeScript | 📅 2026-11-28
+* [DocsGPT - Documentation Assistant](https://github.com/arc53/DocsGPT/) ⭐ 18,391 | 🐛 78 | 🌐 Python | 📅 2026-11-28
 * [Roc Toolkit](https://github.com/roc-streaming/roc-toolkit) ⭐ 1,267 | 🐛 121 | 🌐 C++ | 📅 2026-11-16
 * [PortScanner](https://github.com/vinitshahdeo/PortScanner/) ⭐ 150 | 🐛 100 | 🌐 Python | 📅 2024-06-07
 * [simC](https://github.com/cimplec/sim-c) ⭐ 139 | 🐛 13 | 🌐 Python | 📅 2022-12-21
@@ -69,4 +69,4 @@ See all meetups and events [here](https://hacktoberfest.digitalocean.com/events)
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-27._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-28._
